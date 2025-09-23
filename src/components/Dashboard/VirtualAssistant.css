@@ -1,0 +1,180 @@
+/* Floating Chat Button */
+.virtual-assistant-btn {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 1rem;
+  border-radius: 50%;
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+  z-index: 50;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: bounce 2s infinite;
+}
+
+.virtual-assistant-btn:hover {
+  transform: translateY(-4px) scale(1.1);
+}
+
+/* Chat Window */
+.virtual-assistant-window {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 24rem;
+  height: 600px;
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  z-index: 50;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+
+/* Header */
+.virtual-assistant-header {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  padding: 1rem;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+}
+
+.virtual-assistant-header h3 {
+  font-weight: 600;
+}
+
+.virtual-assistant-header p {
+  font-size: 0.75rem;
+  color: #dbeafe;
+}
+
+/* Messages */
+.virtual-assistant-messages {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.virtual-assistant-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.virtual-assistant-messages::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 3px;
+}
+
+/* Message Bubbles */
+.message-bubble {
+  max-width: 75%;
+  padding: 0.75rem 1rem;
+  border-radius: 1.25rem;
+  font-size: 0.875rem;
+  position: relative;
+  word-wrap: break-word;
+  line-height: 1.3;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.message-bubble.bot {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-bottom-left-radius: 0;
+}
+
+.message-bubble.user {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  border-bottom-right-radius: 0;
+}
+
+.message-bubble p.time {
+  font-size: 0.7rem;
+  margin-top: 0.25rem;
+  color: rgba(0,0,0,0.4);
+}
+
+.message-bubble.user p.time {
+  color: rgba(255,255,255,0.7);
+}
+
+/* Quick Action Buttons */
+.quick-actions {
+  padding: 0.5rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.quick-actions button {
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quick-actions button:hover {
+  background-color: #f3f4f6;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Input Section */
+.virtual-assistant-input {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.virtual-assistant-input input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.virtual-assistant-input input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+.virtual-assistant-input button {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.virtual-assistant-input button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+
+/* Bounce animation */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
